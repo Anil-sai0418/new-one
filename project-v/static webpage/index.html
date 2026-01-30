@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TypeVex | Master Your Speed</title>
+    <link rel="stylesheet" href="index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+
+    <div class="bg-grid"></div>
+
+    <nav class="navbar">
+        <div class="logo">Type<span class="highlight">Vex</span></div>
+        <div class="nav-right">
+            <ul class="nav-links">
+                <li><a href="#">Leaderboard</a></li>
+                <li><a href="#">Practice</a></li>
+            </ul>
+            <button id="theme-toggle" class="icon-btn" aria-label="Toggle Theme">
+                <i class="ph ph-sun"></i>
+            </button>
+            <a href="#" class="btn-login">Login</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <div class="badge-container">
+                <span class="badge">v2.0 Now Live</span>
+            </div>
+            <h1>The Ultimate <br> <span class="gradient-text">Typing Experience</span></h1>
+            <p class="subtitle">Elevate your keystrokes. Analyze metrics in real-time. Compete globally on a platform built for speed enthusiasts.</p>
+            
+            <div class="cta-group">
+                <a href="#" class="btn-primary">Start Typing <i class="ph ph-arrow-right"></i></a>
+                <a href="#" class="btn-secondary">View Demo</a>
+            </div>
+        </div>
+        
+        <div class="hero-visual">
+            <div class="glass-card float-animation">
+                <div class="card-header">
+                    <div class="dot red"></div>
+                    <div class="dot yellow"></div>
+                    <div class="dot green"></div>
+                </div>
+                <div class="typing-simulation">
+                    <span class="text-dim">The quick brown f</span><span class="cursor">|</span><span class="text-remaining">ox jumps over...</span>
+                </div>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <span class="label">WPM</span>
+                        <span class="value">124</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="label">ACCURACY</span>
+                        <span class="value">99%</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="label">RANK</span>
+                        <span class="value top">#42</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="features">
+        <div class="feature-card">
+            <div class="icon-box"><i class="ph ph-chart-line-up"></i></div>
+            <h3>Real-time Analytics</h3>
+            <p>Track your WPM and accuracy with millisecond precision.</p>
+        </div>
+        <div class="feature-card">
+            <div class="icon-box"><i class="ph ph-sword"></i></div>
+            <h3>Multiplayer Duel</h3>
+            <p>Challenge friends in head-to-head typing battles.</p>
+        </div>
+        <div class="feature-card">
+            <div class="icon-box"><i class="ph ph-paint-brush"></i></div>
+            <h3>Custom Themes</h3>
+            <p>Unlock premium aesthetic themes designed for focus.</p>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
